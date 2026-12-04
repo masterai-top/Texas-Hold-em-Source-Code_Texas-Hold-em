@@ -1,8 +1,8 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [图文网站](https://masterai-top.github.io/Texas-Hold-em-Source-Code_Texas-Hold-em/)
 
-# 德州扑克源码：C++ 服务端与 TypeScript 客户端
+# 德州扑克源码：C++ 服务端与 unity 客户端
 
-本仓库是一套面向多人德州扑克开发的**德州源码**项目，展示游戏回合核心、房间消息桥接、俱乐部接口和客户端消息层。页面以“德州扑克、德州源码”为主关键词，并围绕真实代码文件说明牌局怎样开始、计时、发牌、结算，以及 C++/Tars 与 TypeScript/Protobuf 如何连接房间和客户端。
+本仓库是一套面向多人德州扑克开发的**德州源码**项目，展示游戏回合核心、房间消息桥接、俱乐部接口和客户端消息层。页面以“德州扑克、德州源码”为主关键词，并围绕真实代码文件说明牌局怎样开始、计时、发牌、结算，以及 C++/Tars 与 unity 如何连接房间和客户端。
 
 [![C++](https://img.shields.io/badge/server-C%2B%2B-9f2e3c)](./gameserver.cpp)
 [![TypeScript](https://img.shields.io/badge/client-TypeScript-086b58)](./MsgHandlerModel.ts)
@@ -72,4 +72,4 @@
 - Telegram: [@xuzongbin001](https://t.me/xuzongbin001)
 - Email: [masterai918@gmail.com](mailto:masterai918@gmail.com)
 
-本仓库用于合法的软件评估、技术研究与授权项目沟通，不构成上线、合规或性能承诺。
+本仓库用于合法的软件评估、技术研究与授权项目沟通。
